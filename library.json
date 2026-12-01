@@ -1,0 +1,52 @@
+{
+  "title": "Harjutused kaardil",
+  "machineName": "H5P.OnMap",
+  "majorVersion": 1,
+  "minorVersion": 1,
+  "patchVersion": 22,
+  "runnable": 1,
+  "embedTypes": [
+    "iframe"
+  ],
+  "author": "UrmasV",
+  "license": "MIT",
+  "description": "Kaardipõhised harjutused: paiguta, joonista või leia (POM/DOM/FOM ühes).",
+  "coreApi": {
+    "majorVersion": 1,
+    "minorVersion": 24
+  },
+  "preloadedJs": [
+    {
+      "path": "scripts/onmap.js"
+    }
+  ],
+  "preloadedDependencies": [
+    {
+      "machineName": "H5P.PlaceOnMap",
+      "majorVersion": 1,
+      "minorVersion": 0
+    },
+    {
+      "machineName": "H5P.WriteOnMap",
+      "majorVersion": 1,
+      "minorVersion": 0
+    },
+    {
+      "machineName": "H5P.DrawOnMap",
+      "majorVersion": 1,
+      "minorVersion": 6
+    },
+    {
+      "machineName": "H5P.FindOnMap",
+      "majorVersion": 1,
+      "minorVersion": 6
+    }
+  ],
+  "editorDependencies": [
+    {
+      "machineName": "H5PEditor.MapAnnotation",
+      "majorVersion": 1,
+      "minorVersion": 8
+    }
+  ]
+}
